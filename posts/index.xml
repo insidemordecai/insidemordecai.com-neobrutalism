@@ -5,9 +5,50 @@
     <link>https://neobrutalist.insidemordecai.com/</link>
     <description>Personal website and blog about tech, media, books, music, homelabs, and life in Kenya.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:28:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:54:43 GMT</lastBuildDate>
     <copyright>CC BY-NC-SA 4.0 — Mordecai Kipng’etich</copyright>
     <atom:link href="https://neobrutalist.insidemordecai.com/posts/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Maybe The NYT Isn&apos;t The Worst Home for Letterboxd</title>
+      <link>https://neobrutalist.insidemordecai.com/the-letterboxd-buyout/</link>
+      <guid isPermaLink="true">https://neobrutalist.insidemordecai.com/the-letterboxd-buyout/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:54:43 GMT</pubDate>
+      <description>Why I think The NYT beats out the alternatives but I still have my doubts.</description>
+      <content:encoded><![CDATA[<p>If you&#39;re not up to date with the news, then <a href="https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition" target="_blank" rel="noopener noreferrer">The New York Times is buying Letterboxd for $330 million</a>.</p>
+<p>The news sucks but out of all the rumoured companies who placed a bid to buy Letterboxd, The <em>NYT</em> isn&#39;t the worst outcome.
+Companies like Netflix, Sony and A24 would have compromised the reliability of the reviews.
+They could prop up their productions to the forefront of the app through editorial journals or push aside the negative reviews. 
+So... it seems The <em>NYT</em> is our best bet.
+I just wish the platform didn&#39;t need to be sold. 
+I switched to Letterboxd and <a href="https://serializd.com/" target="_blank" rel="noopener noreferrer">Serializd</a> not too long ago as <a href="https://techcrunch.com/2026/07/02/popular-tv-tracking-app-tv-time-is-shutting-down-as-company-focuses-on-ai/" target="_blank" rel="noopener noreferrer">TV Time died a slow painful death</a>. </p>
+<p>What next?</p>
+<p>As expected, the company was quick to say that Letterboxd will continue to operate business as usual but I doubt that. 
+That has always been the first statement when many beloved products get bought out.
+It&#39;s usually the case up until growth targets become an issue.
+Oftentimes, though, shareholders are the real culprits when they demand more and the company slowly forgets their users.
+The acquired company will inevitably be the first on the chopping block. 
+This script has repeated itself over and over again with multiple companies. 
+Instagram and WhatsApp were amazing but Meta is doing everything in its power to make them suck. 
+Amazon bought Goodreads and the platform has since been stuck in the 2000s.</p>
+<p>So who&#39;s to say Letterboxd won&#39;t follow suit?</p>
+<p>I just don&#39;t know how the service will be enshittified but <a href="https://en.wikipedia.org/wiki/Enshittification" target="_blank" rel="noopener noreferrer">enshittification</a> will definitely happen. 
+Hopefully it won&#39;t be as bad as their reputation and we don&#39;t get adversely affected. 
+We&#39;ll just have to clench our cheeks and hope they somehow break the norm.
+Wordle is still around after all, so at least there&#39;s some precedent for them leaving things as-is.</p>
+<p>In the meantime, it might be wise to regularly export your data from Letterboxd.
+Also, if you have any good alternatives, open-source or not, that I can try out, reach out. </p>
+<h2 id="explore-further">Explore Further</h2>
+<ul>
+<li><a href="https://deadsimpletech.com/blog/poor-enshittified-souls" target="_blank" rel="noopener noreferrer">Poor enshittified souls by Iris Meredith (deadSimpleTech)</a></li>
+<li><a href="https://pluralistic.net/2023/01/21/potemkin-ai/#hey-guys" target="_blank" rel="noopener noreferrer">Tiktok’s enshittification by Cory Doctorow</a> - &quot;Here is how platforms die: first, they are good to their users; then they abuse their users to make things better for their business customers; finally, they abuse those business customers to claw back all the value for themselves. Then, they die.&quot;</li>
+<li><a href="https://en.wikipedia.org/wiki/Criticism_of_Amazon" target="_blank" rel="noopener noreferrer">Wikipedia: Criticism of Amazon</a></li>
+<li><a href="https://pluralistic.net/2023/07/28/microincentives-and-enshittification/" target="_blank" rel="noopener noreferrer">Microincentives and Enshittification by Cory Doctorow</a></li>
+<li><a href="https://www.thepragmaticcto.com/p/why-most-tech-acquisitions-destroy" target="_blank" rel="noopener noreferrer">Why Most Tech Acquisitions Destroy the Thing They Paid For by Allan MacGregor (The Pragmatic CTO)</a></li>
+</ul>
+<div style="margin:28px 0 8px;padding:16px;border:2px solid #101314;background:#ffd447"><p style="margin:0 0 10px;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em">Got thoughts?</p><a href="mailto:mk@insidemordecai.com?subject=Re%3A%20Maybe%20The%20NYT%20Isn't%20The%20Worst%20Home%20for%20Letterboxd" style="display:inline-block;border:2px solid #101314;background:#fffdf6;padding:8px 14px;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;font-size:13px;font-weight:700;text-decoration:none;color:#101314">Reply by email →</a></div>]]></content:encoded>
+      <category>Opinion</category>
+      <category>Buyout</category>
+    </item>
     <item>
       <title>2026 in Music</title>
       <link>https://neobrutalist.insidemordecai.com/2026-in-music/</link>
